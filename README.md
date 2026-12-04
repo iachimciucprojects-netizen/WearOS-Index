@@ -1,3 +1,5 @@
+<p align="center"><strong>English</strong> · <a href="README.ru.md">Русский</a></p>
+
 # WearOS Index
 
 A community-maintained index of **Wear OS wearables from any brand**, from current devices to historical Android Wear. Find devices, track updates and public source code, and share reproducible compatibility results.
